@@ -1,0 +1,9 @@
+# Sui Move build artifacts
+build/
+.move/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp

@@ -1,0 +1,9 @@
+[package]
+name = "move_token_vault"
+edition = "2024.beta"
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/testnet" }
+
+[addresses]
+move_token_vault = "0x0"
