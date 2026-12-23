@@ -1,0 +1,3 @@
+*.move linguist-detectable=true linguist-language=Move
+README.md linguist-detectable=false
+LICENSE linguist-detectable=false
